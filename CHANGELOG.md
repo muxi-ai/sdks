@@ -3,7 +3,20 @@
 All notable changes to the MUXI SDKs will be documented in this file.
 Changes apply to all 12 SDKs (Go, Python, TypeScript, Ruby, PHP, C#, Java, Kotlin, Swift, Dart, Rust, C++) unless noted otherwise.
 
-## [Unreleased]
+## [1.20261227.0] - 2026-12-27
+
+Released for Python, TypeScript, Go, C#, Kotlin, Dart, PHP, Ruby, Rust and Swift. Java and C++ are not part of this release.
+
+### Changed
+- The license is now Apache 2.0. The packages declared MIT by mistake.
+- Kotlin SDK only: OkHttp 5.5.0 and Kotlin 2.4.20.
+- Rust SDK only: `reqwest` 0.12, with rustls instead of native-tls, so OpenSSL is no longer needed.
+
+### Security
+- Rust SDK only: the lockfile no longer has known vulnerable packages. This includes `h2` 0.3, which came in through `reqwest` 0.11.
+- Updated the GitHub Actions and test tools used to build and publish the SDKs.
+
+## [1.20260713.0] - 2026-07-13
 
 ### Added
 - UI widget support (Response Envelope UI) across all 12 SDKs: chat streams now surface the `event: ui` frame delivered before `event: done`. Go exposes typed `UIWidget`/`UIOption` on `ChatChunk.UI` and TypeScript exports `UIWidget`/`UIOption` interfaces (chunks yield `{ type: "ui", ui: [...] }`); the frame-based SDKs (Python, Ruby, PHP, C#, Java, Kotlin, Swift, Dart, Rust, C++) add an idiomatic `parse_ui_widgets`/`parseUiWidgets` helper that extracts the widgets array from a ui frame and returns empty for other or malformed frames. Unknown widget types pass through untouched (progressive enhancement).
