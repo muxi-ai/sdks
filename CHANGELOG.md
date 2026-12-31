@@ -3,6 +3,16 @@
 All notable changes to the MUXI SDKs will be documented in this file.
 Changes apply to all 12 SDKs (Go, Python, TypeScript, Ruby, PHP, C#, Java, Kotlin, Swift, Dart, Rust, C++) unless noted otherwise.
 
+## [1.20261231.0] - 2026-12-31
+
+Released for Java and Kotlin only.
+
+### Changed
+- Java SDK only: the license is now Apache 2.0. The package declared MIT by mistake.
+
+### Security
+- Java and Kotlin SDKs: updated OkHttp to 4.12.1 (Java) and 5.5.1 (Kotlin). These versions reject the compromised intermediate certificates from CVE-2026-111943.
+
 ## [1.20261227.0] - 2026-12-27
 
 Released for Python, TypeScript, Go, C#, Kotlin, Dart, PHP, Ruby, Rust and Swift. Java and C++ are not part of this release.
