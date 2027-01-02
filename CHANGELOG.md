@@ -3,7 +3,7 @@
 All notable changes to the MUXI SDKs will be documented in this file.
 Changes apply to all 12 SDKs (Go, Python, TypeScript, Ruby, PHP, C#, Java, Kotlin, Swift, Dart, Rust, C++) unless noted otherwise.
 
-## [1.20261231.0] - 2026-12-31
+## [1.20270102.0] - 2027-01-02
 
 Released for Java and Kotlin only.
 
